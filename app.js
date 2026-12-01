@@ -12,10 +12,11 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fold=s=>String(s).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const slug=s=>fold(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'x';
 const $=id=>document.getElementById(id);
+const frDate=d=>/^\d{4}-\d\d-\d\d$/.test(d||'')?d.split('-').reverse().join('-'):(d||'?');
 let D={items:[],eds:[],src:{},maj:''};
 const S={ed:'tous',ph:'avenir',st:new Set(),per:'',q:'',src:new Set(),sort:'gamme'};
 try{const m=JSON.parse(localStorage.getItem('sjdr')||'{}');if(m.ph)S.ph=m.ph;if(m.sort)S.sort=m.sort}catch(e){}
-
+ 
 /* période : clé triable, libellé, dépassé ? */
 function per(e){
   const t=fold(e||'').trim();
@@ -65,7 +66,7 @@ function pass(i,skip){
   return true;
 }
 function save(){try{localStorage.setItem('sjdr',JSON.stringify({ph:S.ph,sort:S.sort}))}catch(e){}}
-
+ 
 function renderStrip(){
   const m=new Map();
   for(const i of D.items)if(edOk(i)&&i.ph==='avenir'&&pass(i,'per')){const b=m.get(i.b[0])||{l:i.b[1],k:i.b[2],n:0};b.n++;m.set(i.b[0],b)}
@@ -80,7 +81,7 @@ function renderNav(){
   const c={};let tot=0;
   for(const i of D.items)if(pass(i)){c[i.ed]=(c[i.ed]||0)+1;tot++}
   const opt=[['tous','Tous les éditeurs',tot],...D.eds.map(e=>[e,e,c[e]||0])];
-  $('nav').innerHTML=opt.map(([k,l,n])=>`<button data-ed="${esc(k)}" aria-current="${S.ed===k}" class="${n?'':'none'}"><span>${esc(l)}</span><small>${n}</small></button>`).join('');
+  $('nav').innerHTML=opt.map(([k,l,n])=>`<button data-ed="${esc(k)}" aria-current="${S.ed===k}" class="${n?'':'none'}"${n?'':' title="Aucune entrée avec les filtres actuels"'}><span>${esc(l)}</span><small>${n}</small></button>`).join('');
   $('edsel').innerHTML=opt.map(([k,l,n])=>`<option value="${esc(k)}"${S.ed===k?' selected':''}>${esc(l)} (${n})</option>`).join('');
   const cur=$('nav').querySelector('[aria-current=true]');if(cur&&renderNav.scroll){cur.scrollIntoView({block:'nearest'});renderNav.scroll=false}
 }
@@ -93,6 +94,7 @@ function renderTool(){
    +'<span class="sep"></span><label class="lab" for="sort">Tri</label><select id="sort" class="tsel"><option value="gamme"'+(S.sort==='gamme'?' selected':'')+'>Par gamme</option><option value="date"'+(S.sort==='date'?' selected':'')+'>Par échéance</option></select>'
    +(srcs.length>1?'<span class="sep"></span><span class="lab">Source</span>'+srcs.map(k=>`<button data-src="${esc(k)}" aria-pressed="${S.src.has(k)}">${esc(D.src[k].n)}</button>`).join(''):'');
   const a=[];
+  if(S.ph!=='tout')a.push(PH.find(p=>p[0]===S.ph)[1].toLowerCase()+' uniquement');
   if(S.per){const it=D.items.find(i=>i.b[0]===S.per);a.push('période '+(it?it.b[1]:S.per))}
   if(S.q)a.push('recherche « '+S.q+' »');
   if(S.st.size)a.push([...S.st].map(k=>ST[k][0]).join(', '));
@@ -138,11 +140,11 @@ function fromHash(){const h=location.hash.replace(/^#ed-/,'');const e=D.eds.find
 function load(txt,origin){
   D=parse(txt);
   const s=Object.entries(D.src).map(([k,v])=>`<a href="${esc(v.u)}" rel="noopener noreferrer">${esc(v.n)}</a> (${esc(v.i)})`).join(' · ');
-  $('meta').innerHTML=`${D.items.length} entrées, ${D.eds.length} éditeurs · données du ${esc(D.maj||'?')} · ${s}`;
-  $('foot').textContent='Fichier : '+origin+'. Format : @Éditeur, #Gamme, puis statut|échéance|ouvrage|note|source.';
+  $('meta').textContent=`${D.items.length} entrées, ${D.eds.length} éditeurs · données du ${frDate(D.maj)}`;
+  $('foot').innerHTML='Sources : '+s+'. Fichier : '+esc(origin)+'. Format : @Éditeur, #Gamme, puis statut|échéance|ouvrage|note|source.';
   fromHash();
 }
-
+ 
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.ed!==undefined)go(b.dataset.ed);
@@ -150,7 +152,7 @@ document.addEventListener('click',ev=>{
   else if(b.dataset.ph){S.ph=b.dataset.ph;if(S.ph!=='avenir'&&S.ph!=='tout')S.per='';save();render()}
   else if(b.dataset.st){S.st.has(b.dataset.st)?S.st.delete(b.dataset.st):S.st.add(b.dataset.st);render()}
   else if(b.dataset.src){S.src.has(b.dataset.src)?S.src.delete(b.dataset.src):S.src.add(b.dataset.src);render()}
-  else if(b.id==='clear'){S.per='';S.q='';S.st.clear();S.src.clear();$('q').value='';render()}
+  else if(b.id==='clear'){S.per='';S.q='';S.ph='tout';S.st.clear();S.src.clear();$('q').value='';save();render()}
   else if(b.id==='prev'||b.id==='next'){const k=['tous',...D.eds],i=k.indexOf(S.ed)+(b.id==='next'?1:-1);if(k[i])go(k[i])}
 });
 document.addEventListener('change',ev=>{
@@ -169,7 +171,8 @@ window.addEventListener('popstate',fromHash);
 document.addEventListener('dragover',e=>{e.preventDefault();document.body.classList.add('drop')});
 document.addEventListener('dragleave',e=>{if(!e.relatedTarget)document.body.classList.remove('drop')});
 document.addEventListener('drop',e=>{e.preventDefault();document.body.classList.remove('drop');const f=e.dataTransfer.files[0];if(f)f.text().then(t=>load(t,f.name))});
-
+ 
 fetch('sorties.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>load(t,'sorties.txt'))
  .catch(()=>{$('meta').textContent='Fichier sorties.txt introuvable à côté de la page : chargez-le avec le bouton en bas ou glissez-le ici.';$('title').textContent='Aucune donnée';});
 }
+ 
