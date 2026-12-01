@@ -1,0 +1,1075 @@
+// sorties-jdr v1 — données brutes compactes (une ligne = un ouvrage ou un lot)
+// @Éditeur / #Gamme / statut|échéance|ouvrage|note|source  (champs vides en fin de ligne omis ; source f par défaut)
+!src f|Le Fix (DI6DENT)|https://lefix.di6dent.fr/planning-des-sorties-francophones-2/|page modifiée le 2026-11-09|lue le 2026-12-01
+!src g|Le GROG|https://www.legrog.org/planning|non lue : lecture automatique refusée (robots.txt), en attente d'une copie
+!maj 2026-12-01
+!st D=Dispo L=Livraison en cours P=Précommande C=Financement en cours F=Financé V=Financement prévu R=Retard A=Annoncé ?=Rumeur X=Annulé / arrêté T=Transféré
+ 
+@2d sans faces
+#Erdorin:2300
+A|non daté|Jeu (suite de Tigres Volants)|Avec Love Engine
+#Itras By
+?|non daté|Recueil de scénarios
+#La Noire Essence
+A|non daté|Jeu (univers d'Ajia)
+#Les contes du soleil couchant
+V|fin 2026|VF de Yuuyake Koyake
+#Maxbrown
+V|très prochainement|Deck de tarot officiel|Suppléments PDF déjà sur itch.io
+A|2027|Recueil de scénarios
+#Nightprowler 3
+A|non daté|3e édition (contexte déplacé vers Elyath)
+@500 Nuances de Geek
+#Agôn 2e édition
+F|fin 2026|Livre de base (système Paragon)|140 % ; PDF dispo, physique en retard
+X||Compilation de 12 îles|Palier non atteint
+#Deathmatch Island
+X||Cadres supplémentaires
+#Dungeon Roots 1981
+D||Jeu OSR « cut & play »
+A|non daté|Tome 2|En préparation
+#Geeks & Dragons
+C||Livre sur l'histoire du JdR francophone 1983-1995
+#Ironsworn
+R|fin 2026|Jeu, Delve, deck d'oracles, Lodestar, Starforged|>700 % ; prévu avril 2025
+#La Caravelle
+A|non daté|Projet|Développement discret
+#Omega Alternative
+D||Livre de base + FATE Condensed + Livre de Hanz
+@Aether Labs
+#Everway
+A|2027 ?|VF|En traduction
+#Pénombre
+D||Boîte de découverte|Texte en PDF gratuit
+F|avant Noël 2026|Livre de base, écran, Le Pensoir des Psycholunes, supplément Lorgol, accessoires|1650 % ; Late pledge en cours ; initialement juillet 2026
+@Agate Éditions
+#7e Mer 3e édition
+F|printemps–automne 2027|Livre de base, Secrets, boîte, écrans, cartes|Bilingue
+#Brancalonia
+L||The Empire Whacks Back (papier)|Prévu nov. 2024
+F|mars 2027|Bestiaire, guide de l'État-lie, campagne, pochette|>600 %
+D||Il était une fois en Etat-lie
+A|non daté|Francalonia
+#Changelin : les Disparus
+D||Base, écran, Oak Ash & Thorn, scénarios, deck|>200 %
+D||Kiths & Communautés
+?||The Hedge|À confirmer
+#Cy_borg
+V|automne 2026|Jeu (équipe de Mörk Borg)
+#Demon the Descent
+D||Base, écran, The Demon Seed|200 %
+D||Flowers of Hell
+#Draconis
+C||Créatures vol. 2 + Creatures Box
+#Dragons
+D||4 livres de base (PDF prix libre)
+L|oct. 2026|Secrets de la Magie, Puissances d'outreplan, deck, Légendes d'Eana|1100 %
+L|oct. 2026|Échos des profondeurs (solo + accessoires)|>700 %
+X||Le Soleil Intérieur, Broken Forge|Abandonnés après sondage
+?|non daté|Grande campagne|Pas encore écrite
+#Helluva Town
+F|juin 2027|Jeu (toons gangsters)|275 %
+#L'Apocalypse selon Saint-Jean
+C|déc. 2026|Guide de l'Armageddon, Monstres, artbook, accessoires|>500 %, prolongé
+#Last Sabbath
+F|été 2027|Jeu (sorcières)|350 %
+#Les Ombres d'Esteren
+F|mai 2027|Manifeste pour une nouvelle Magience, Flétrissures, album, goodies
+#Les Royaumes d'acier
+D||Par-delà les royaumes frontaliers, Manuel de survie, Les ombres de Ios, livrets, écran|>1000 %
+A|non daté|3 suppléments, Empire du cauchemar
+#Lex Arcana
+F|oct. 2027|La Chute, Encyclopaedia Arcana, Rome, boîte|>300 %
+A|non daté|L'Avènement de l'Atlantide
+#Marco Polo's Legacy
+?||VF possible
+#Mörk Borg
+F|fin 2026|Base, écran, 6 suppléments, coffret, Livre maudit de la légion de Lutèce|>1400 %
+#Nemesis
+V|début 2027|JdR solo/court
+#Pumpkin Spice
+V|prochainement|VF (Acheron)
+#Tainted Grail
+D||Base + Voyage pour Avalon
+C|hiver 2026|Vie et Mort en Avalon (3 livres + accessoires)
+A|non daté|Bestiaire
+#Torchbearer
+D||Gamme complète
+#Vampire : le Requiem
+D||Spilled Blood + Requiem pour la reine
+@A.K.A. Games
+#Coriolis
+T||Nouvelle édition|Confiée à Arkhane
+#Fragged Empire
+D||Base, écran, livrets, 4 scénarios, Antagonistes
+#Fragged Kingdom
+R|non daté|Supplément PDF
+#Les Ruines de Symbaroum
+D||Trilogie, écran, dossiers, carte|5E
+#Symbaroum
+D||Mère des Ténèbres, Guide du meneur, etc.
+L|Noël 2026|Davokar s'éveille|Initialement Noël 2025
+R|non daté|Boîte d'initiation|PDF seulement pour l'instant
+@Akiléos
+#Delta Green
+R|non daté|Livres MJ et PJ, coffret, scénarios, écran, kit|1300 % ; PDF dispo ; prévu mai 2025
+V|automne 2026|Night at the Opera, Impossible Landscapes
+#Dungeon Crawl Classics
+D||4 modules|Lankhmar abandonné, droits expirés
+A|fin 2026|Réédition du livre de base + nouveaux modules|Nouveau financement
+#Flabbergasted
+D||Livre de base, carte poster|300 %
+A|non daté|Mystified, écran
+#Knock!
+P|bientôt|Knock! #1|Mook OSR
+#L'Odyssée – Les sombres récits
+F|nov. 2026|Base, cartes, dés|200 %
+#Zweihänder
+D||Base, Main gauche, écran
+?||Flames of Freedom, Eternal Night of Lockwood
+@Antre Monde
+#Célestopol 1922
+D||Base, Les Braises de Prométhée, écran, tarot, carte|350 %
+A|non daté|Supplément Lune-Terre|En préparation
+#Devâstra – Transcendance
+F|automne 2026|4 livres, écran, carte, deck, dossiers|>200 % ; prévu oct. 2025
+#Empire
+F|mars 2027|Base, écran, Brumaire, prétirés, scénarios|>500 %
+#Grimwild
+A|2027|VF
+#Kamicha
+A|S2 2026|Réédition
+#Knight
+R|2026|Parias : base, suppléments régionaux, bestiaire, campagne, écran, decks|550 % ; prévu fin 2025
+A|bientôt|Boîte de recrutement (10 ans)|PDF dispo, physique chez l'imprimeur
+V|fin 2026|Spectre, L'Héritage perdu, compilation papier
+A|non daté|Version anglaise
+#Les As de la Jungle
+A|non daté|Boîte découverte + livre enfants|Gamefound
+#Les Chroniques de l'Étrange
+P|oct. 2026|Chez Lau
+#Mappa Mundi
+A|2027|VF (coffret + tarot)
+#One More Quest
+F|automne 2026|Base, recueil 15 scénarios, accessoires|<200 % ; Impression groupée
+#:Otherscape
+F|S1 2027|Metro, Tokyo, Action Database, écran|360 %
+#Our Brilliant Ruin
+A|fin 2026 / début 2027|VF
+#Star Trek Adventures 2
+D||Set de base|Livré avril 2026
+F|automne 2026|Reste de la gamme (Guide d'exploration, Journal du Capitaine…)|666 %
+V|fin 2026|3 nouveaux suppléments
+#Stewpot
+F|janv. 2027|Base, mini-jeux, Dés, Donjons & Douceurs|500 %
+@Arkhane Asylum Publishing
+#Alien
+A|T1 2027|Alien Evolved
+#Assassin's Creed
+X||2 livres, accessoires|700 % ; licence expirée, retiré de la vente
+#Avatar Légendes
+D||Base, boîte d'initiation, scénarios, écran, decks|>1000 %
+D||Republic City|Gamme close
+#Blade Runner
+D||Boîte découverte, base, écran, Fiery Angels
+#Broken Compass
+D||Base, Jolly Roger, L'âge d'or, Voyages extraordinaires, Univers parallèles, Fortune & Gloire|600 %
+#Broken Tales
+D||Base, Les brisés, portfolios|300 %
+#Changelin : le Songe
+D||Base, livret d'initiation, livre du joueur, écran|700 %
+#Colostle
+D||Livre (Les Pièces-Contrées)
+A|lointain|Kyodaina
+#Coriolis
+A|début 2027|The Great Dark (2e éd.)
+#Cyberpunk Red
+D||Edgerunners Mission Kit
+P|imminent|Danger Gal Dossier
+A|2027|Interface Red 3, supplément Night City
+#Discworld
+F|lointain|Base, écran, guides, suppléments, cartes|450 % ; attend la VO
+#Dolmenwood
+A|2027|VF
+#Doomsong
+A|lointain|VF
+#Dragonbane
+A|bientôt|Le sentier de la gloire (campagne)
+#Dune
+X||Pions et Pouvoirs, supplément intrigues|Licence perdue
+#Fallout
+D||Le guide du vagabond
+A|2026|Campagne + supplément New Vegas
+#Forbidden Lands
+R|non daté|La désolation de givre|Espéré avril 2026
+#GODS
+D||2 livres de base, écran, dossiers|600 % ; campagne pas encore écrite
+#Heroes of Cerulea
+A|lointain|VF
+#Humblewood
+D||Base, écran, starter, accessoires|~2 ans de retard
+#Hunter : le Jugement
+A|automne 2026|Alma Matters
+#Invincible
+A|été 2027|VF
+#Kult
+D||Divinity Lost, La Madone Noire
+A|2026 ?|Par-delà l'obscurité
+#L'Empire des Cerisiers
+D||Kodaijin Monogatari
+#Les Royaumes magiques
+D||Artbook
+#Mage 20e
+D||Mini-retirage|Précommande POD
+#Maléfices 4
+A|proche|Enquêtes Maléficieuses vol. 2
+#Metro 2033
+A|non daté|2 suppléments
+#Mothership
+A|2027|VF
+#Mutant : Year Zero
+A|2027|Ad Astra
+#Neverland
+D||Livre|Oz / Wonderland incertains
+#Pirate Borg
+D||Livre de base|Livré Noël 2025
+R|fin T1 2027|Kit, Guide du joueur, L'ivresse des profondeurs, accessoires
+#Rabbit Hole
+D||La couronne de sel
+D||Vague 1 (6 jeux courts)
+D||Vague 2 : Son Odyssée, Drama Lama, Féaux
+A|non daté|Vague 3 : Faoria, Cloud Empress, Orc Borg
+#Raiders of the Serpent Sea
+A|début 2027|VF
+#Raven
+F|automne 2026 (nov. ?)|Base, recueil, accessoires|300 %
+#Shadowdark
+D||Base, écran, kit, scénarios, Cursed Scroll 1-3, Sacrebleu !
+A|non daté|Cursed Scroll 4-6, Unnatural Selection, compilation guides
+#Shiver
+F|nov. 2026|Base, écran, recueil, setting gothique
+#Tales from the Loop
+A|non daté|They Grow Up So Fast|Boîte de base en réimpression
+#The Division
+F|nov. 2026|Boîte, 2 livres, écran, accessoires|Bilingue
+#The Electric State
+X||VF
+#The Walking Dead
+D||Gamme|Pas de suivi prévu
+#Vaesen
+A|non daté|Mythic Britain, Mystères des Saisons
+#Vampire V5
+A|non daté|In Memoriam, La Fange Écarlate
+#Werewolf : L'Apocalypse
+A|automne 2026|La Nation Brisée|Un relent de gangrène dispo
+@Barbu Inc.
+#City of Mist
+D||Local Legends|400 %, livré en avance
+#La Légende de Fëha
+A|non daté|Jeu|Dark fantasy
+#Lames cruelles, sang vertueux
+D||Livre + 2 scénarios|Wuxia
+#Legend of Mist
+A|2027|Jeu|Médiéval-fantastique
+#Sigil & Shadow
+D||Livre|Gamme Persona
+#Spire
+D||Base, Strata, Eidolon Sky, Kings of Silver (PDF)
+@Black Book Editions
+#Cœurs vaillants 2
+D||Argosia|PDF/POD
+A|fin 2026|Bestiaire
+A|non daté|GVM Online, Charognards, HPL Chronicles, Le Monde invisible
+#Cats!
+P||Supplément Égypte
+#Chroniques Oubliées Aventures
+D||Pointe Noire
+P||Les enfants de l'arbre
+#Chroniques Oubliées Contemporain
+P|2026|Toon Confidential
+A|fin 2026|Blockbusters
+#Chroniques Oubliées Fantasy 2
+L|automne 2026|Compagnon, Imaginarium, L'île perdue, deck, 7 modules, boîte|1300 %
+P||Pirates de l'archipel Émergé
+F|automne 2027|Orcs et Elfes d'Osgild, Halfelins, campagne, boîte d'initiation|1200 %
+#Chroniques Oubliées Galactiques
+D||Base, Paradis perdu, écran, dés|1779 %
+V|2026|L'intelligence d'Orion, La dernière chasse d'Orion, Le Bras d'Orion
+#Cthulhu : Origines
+D||2 livres de base, écran, recueil de 6 scénarios, goodies|1000 %, gros retard
+#Daggerheart
+D||Base, decks, écran, dés, gemmes
+F|non daté|Hope & Fear
+A|printemps 2027|Édition collector limitée
+#Dies Irae
+D||Base, écran, Noblesse, bestiaire, 4 scénarios|700 %
+#Fading Suns
+D||3 livres de base, guide des factions, scénarios, kit MJ|800 %
+#Laelith
+D||Provinces du Haut-Lac, Les gardiens silencieux, cartographies
+#Les Autres
+V|début nov. 2026|Jeu (Lynkus)
+#Les Terres d'Arran
+A|2027|3 suppléments (magie, Mages, campagne)|En écriture
+#My Little Pony
+D||Base, compagnon, écran
+#Pathfinder 2
+D||Prey for Death, Rideau !, War of Immortals, Divine Mysteries
+A|bientôt|Nouvelle boîte d'initiation|En traduction
+F|printemps 2027|Tian Xia (2 guides), La saison des fantômes, Armes & équipement, La crypte des trésors|>1000 %
+R|non daté|Nature mystique (5 ouvrages)|À l'impression
+#Polaris 4
+A|déc. 2026 – janv. 2027|Jeu (moteur CO)
+#Rôle'n Play
+F|annoncé automne 2025|Livre de la meneuse avancé, Empire Minéen|Statut actuel non précisé
+L|oct. 2026 (boutiques)|Arcanes des Héros (Deep Magic 1-2, Tome of Heroes)
+#Savage Worlds
+D||Compagnon super-pouvoirs|Suite confiée à Torgan
+#Shadow of the Demon Lord
+D||Secrets du Seigneur démon, Atlas du Rûl, Compagnon|>500 %
+D||Arcanes, Philosophie occulte, Atlas des Royaumes indépendants
+R|fin 2026|Héritage du Seigneur-Démon, Atlas III (Freeport), Compagnon de Freeport|~400 % ; PDF dispo
+#Shadowrun
+D||Corps à la carte, Hantise astrale, Ombres et Lumières, Le Grand Tour
+D||Shadowrun Anarchy 2 – Base + écran
+A|fin 2026|Nature sauvage, Moisson fatale
+V|prochains mois|Shadowrun Anarchy 2 – Over the Edge (Le Compagnon, L'Appel du Johnson)|Bilingue
+#Starfinder 2
+F|automne 2026|Livres de base, Livre des aliens, Guide de la galaxie, boîte|700 %
+#The Expanse
+P|bientôt|Le système solaire
+#Torg Eternity
+D||Tharkold
+V|non daté|Orrorsh
+@Dendrobat Prod.
+#Dernières Volontés
+V|bientôt|Jeu
+#Hardi
+D||Bestiaire, 2 scénarios gratuits
+A|non daté|Module médiéval-fantastique
+#Licorne d'abondance
+D||Livre|~200 % ; 5E/OSR
+@Don't Panic Games / Ynnis
+#Cosmere
+L|automne 2026|Boîte découverte, manuel, encyclopédie, campagne, module, écran, decks, dés|Livraison en deux vagues
+#Elder Mythos
+A|2027|VF
+#Fabula Ultima
+L|oct. 2026|Atlas de Natural Fantasy|>700 % ; PDF dispo
+#Ghost in the Shell
+F|2027|Base, campagne, écran, decks, dés, boîte collector|Multilingue
+#La Grande Aventure du JdR
+D||Réédition|Pirou
+#Mon Premier JdR
+D||Color My Quest
+#Nobi Nobi
+D||Horreur, Thriller
+A|nov. 2026|Cyberpunk, Steampunk
+#Thorgal
+C|janv. 2027|Base, Récits du Northland, écran, deck
+#Vileborn
+D||Base, Apocrypha, coffret
+#Wilderfeast
+D||Gamme
+@Dungeons & Dragons
+#Dungeons & Dragons
+D||Manuel des joueurs, Guide du maître, Manuel des monstres (2024)
+D||Boîte d'initiation
+D||Heroes of Faerûn, Adventures in Faerûn
+P|nov. 2026|Ravenloft – Les Reflets de l'Horreur
+@Edge Studio
+#Arkham Horror
+D||Terra Antarctica
+D||Les Rêves de Kingsport
+#Aventures à Rokugan
+D||Base, kit du MJ, La tombe de Iuchiban
+#Aventures en Terre du Milieu
+A|bientôt|Périple en Eriador|Chez l'imprimeur
+A|non daté|Guide du Pays de Bree, Guide de la Montagne Solitaire|Traduits
+?||Erebor Adventures, Rohan Region Guide
+#Degenesis
+V|non daté|Justitienne (boîte collector)|Repoussé
+#Genesys
+D||Base, Royaumes de Terrinoth|Suite peu probable
+#L'Anneau Unique
+D||Les Royaumes des Trois Anneaux
+D||Boîte d'initiation
+#L'Appel de Cthulhu
+D||Recueil de conseils pour le gardien
+D||L'ordre de la pierre|Campagne Années Folles
+A|oct. 2026|Terreur sur l'Orient-Express vol. 1 (2e éd.)|Annoncé imminent
+A|fin nov. 2026|Terreur sur l'Orient-Express vol. 2
+A|nov. 2026|Les accessoires du voyageur
+A|non daté|Campagne francophone
+#La Légende des Cinq Anneaux
+D||Les royaumes célestes, Les Champs de la Victoire
+D||La roue du jugement, Le Sang de la Lionne|Numérique seulement
+D||Les édits de la nature, La Terre imparfaite, Les enfants des cinq vents
+#Midnight
+D||Base + kit du MJ
+A|non daté|Crown of Shadow
+#Star Wars
+D||Réassort de toutes les gammes ; L'Ascension des Séparatistes
+A|fin oct. 2026|L'effondrement de la République|Multi-jeux
+A|nov. 2026|Veille Éternelle (Force et Destinée), Forgé par la Guerre (L'Ère de la Rébellion)
+#Zombicide Chronicles
+D||Guide de terrain, Récits de l'Apocalypse
+@Editions Dérivantes
+#Polskar
+D||Gamme complète
+A|2027 ?|v2
+#Saudade
+C||Base, pack écran, boîte de découverte, carte, deck, suppléments|>400 % ; Solarpunk
+#Voltige
+D||Boîte « Le vent se lève sur Estremer »
+A|2027|Red Moon, les contes de la mer d'étoiles
+P|non daté|Kit Aéropostale + système alternatif pulp (2 livrets)|Préco sur le site éditeur
+A|lointain|La dernière reine
+@Les Éditions du Troisième Œil (LETO)
+#Against the Darkmaster
+A|bientôt|Les Brumes du Val de Sombrebois|En impression, gamme close
+#Cobra
+A|non daté|Nouvelle édition (base, écran)
+#Curseborne
+A|2026|VF
+#Feng Shui
+L|non daté|Aux Portes de l'Outremonde|PDF chapitre par chapitre
+#Kabbale
+D||Les Dits interdits I et II|PDF ; impression plus tard
+A|non daté|Kabbale dans les Hautes terres|Réécriture
+A|non daté|Nouvel écran
+#One%
+A|non daté|Nouvelle édition (ex-Anarchy World Wide)
+#Onyx Path (Trinity, Exalted, Scion, Pugmire…)
+?||VF
+#Valerian
+R|non daté|Coffret, Les Archives du SST
+L||Livre de base|Lente, déjà en boutiques
+#Wraith 20e
+F|non daté|Base, écran, carte de Stygia, Mémoire des Derniers-morts, Book of Oblivion|150 % ; Pas de distribution boutique
+V|non daté|Suivi
+#Wulin
+R|non daté|Écran + livret|Non imprimé
+?||Sur les cendres de l'Empire + cartes|Fin de gamme
+@Les Editions Spectrum
+#Notre-Dame de Paris
+D||Base, recueil 8 scénarios, écran
+A|non daté|Deck de sorts
+#Shield Maidens
+X||VF|CF arrêté à 6 %
+#Thirsty Sword Lesbians
+D||Base + Advanced Lovers & Lesbians
+@Elder-Craft
+#Aria
+D||Le continent du phénix, La cité du savoir
+#Elder Quest
+F|mai 2027|Kit de découverte (8 boîtes)|~600 %
+#Game of Rôles
+D||Hydre, 1979 (+ écrans, coffret)|~400 %
+#Hellfest
+A|non daté|Apocalypse (livre + écran)
+F|mai 2027|Circle of Blood, Dead Raisers, The Great Old Ones|Format Elder Quest
+#Les Guerriers du Silence
+F|oct. 2026|2 livres de base, boîte découverte, écran, grosse boîte
+#Les Lames du Cardinal
+D||v2 : 2 livres de base, coffret, écran, Préludes|>1000 %
+#Oreste 2
+V|2026–2027|2e édition
+@Empyréal
+#Aventures astronautiques
+D||N° 1 et 2
+A|fin 2026|N° 3
+#Capillotracté
+D||Jeu|PDF/POD
+#La Bannière de la Liberté
+D||Livre, BO et écran (PDF)
+#Les Échos Éthériques
+D||N° 39
+#Lore & Legacy
+D||Compagnon du Franc-Lancier
+A|fin 2026|Necropolis
+#Sans-Cœur
+D||Base, écran (PDF), Bréviaire du Revenant, adaptation solo
+A|fin 2026|Danse Macabre
+@Faire Play
+#Discrets
+A|2027|Jeu
+#Fouines
+F|nov. 2026|Base, écran
+#R.A.G.
+A|2027|Jeu
+#Vigor Mortis
+A|2027|Jeu
+@James Tornade
+#Brigandyne
+D||Grimoire|PDF/POD
+D||Cartes de sortilèges et rituels|PDF à découper
+@JdR Éditions
+#Aventurii
+L|nov. 2026|Blackjack|~350 %
+A|non daté|Helios-3
+#Chroniques des Terres-Dragons
+D||N° 22, HS 3
+A|non daté|Suppléments Terres-Dragons|En écriture
+A|non daté|N° 0 (version antique)
+#Friday's Night Zombies
+A|non daté|Nouvelle campagne, réédition de l'écran
+#Imperator
+D||Réédition|Via financement
+#Louxor Academy
+A|non daté|Jeu
+#Majie
+A|non daté|Boîte starter
+#Medjaÿ
+?||Jeu (Égypte, système Imperator)
+#Tiny
+C||Boîte Doudous & Dragons
+@Editions John Doe
+#Bloodlust Metal
+A|non daté|Livre de base, Mois des conquêtes #1|Réédition 1.5
+A|non daté|Silences, Le chagar enchaîné
+#Blue Shock Video
+V|automne 2026|Jeu
+#Donjon & Cie
+D||Livre augmenté, écran, Secrets Excavés|>1200 % ; VA en cours
+#Hellywood 2
+A|2027|Jeu
+#Le Grand Sommeil
+A|2027|Jeu
+#Meute
+D||Territoires – L'Austurland
+A|non daté|Les Lupari
+#Oltréé!
+X||v2
+#Quantiquité, Exil v2
+?||Jeu
+#Sororité
+A|lointain|Spin-off de Meute
+@Jydérie / Dystopia
+#Bois dormant
+D||Jeu
+#Cités abîmées
+D||Jeu|VA sur Kickstarter
+#La clé des nuages
+D||Jeu
+#Malebranche
+D||Jeu (Millevaux)
+#Notre Crépuscule
+D||Jeu
+@Khaos Project
+#Age of Sigmar – Soulbound
+A|2026|Base, écran, boîte d'initiation
+A|non daté|Champions de l'Ordre, Bestiaire, Champions de la Mort|En traduction
+#Imperium Maledictum
+L|nov. 2026|Base, édition collector, écran
+#The Old World
+A|T2 2027|Guide du joueur, Guide du maître, Starter Set, écran
+#Warhammer 4
+R|Noël 2026|L'Empire en ruines
+A|non daté|Salzenmund|En traduction
+A|non daté|Ubersreik III, Archives III, Lustrie, Tribus et Tribulations, Nains – Guide du joueur
+#Wrath & Glory
+D||Base, écran, Litanies des Égarés, Guide du joueur, Enregistrements expurgés
+A|proche|L'Église d'Acier|Chez l'imprimeur
+@Lapin Marteau
+#Château Falkenstein
+D||Comme il faut
+#Dogs in the Vineyard
+A|non daté|VF|En relecture
+#Monsterhearts 2
+D||Volume 2
+#Partir à l'aventure
+D||6 titres (Agôn, J'y suis pour rien !…)|PDF seulement
+#Ryuutama
+D||Nouvelle édition + écran
+@Legion Distribution
+#Achtung! Cthulhu
+D||Set de base
+F|avril 2027|Les Ombres de l'Atlantide, La Forêt de la Peur, Assaut sur le Train du Führer|>500 %
+#Cohors Cthulhu
+V|fin 2026|VF|Sortie courant 2027
+#Infinity
+D||Base, écran, scénarios
+@Leha Editions
+#Les Royaumes Éparpillés
+A|2027|Jeu
+#Star Marx
+D||Réimpression + Kosmokultor
+@Little Dusha
+#La femme de Barbe Bleue
+A|début 2027|VF|Avec Studio Deadcrows
+#Le rêve doit mourir
+A|non daté|Jeu|En développement
+#MIR
+V|avril 2027|Livre de base
+L||Compagnon de l'Agent|CF >1200 %
+#Neo 80
+A|2027|Jeu
+@La Loutre Rôliste
+#Agents temporels
+F|non daté|Base, écran|~200 %
+#Chroniques d'un vampire millénaire
+C||Réimpression (+ Chroniques d'une divinité)
+#L'abbaye de Rosebois
+F|mars 2027|Livre|>350 %
+#L'odyssée d'un géant
+F|nov. 2026|Jeu solo
+#Le pays magique de Yeld
+F|janv. 2027|Base, kit, écran, Devenir des héros|~300 % ; PDF des guides
+#Mon aventure dans les étoiles
+V|prochainement|Jeu solo enfants
+#Pas un démon
+F|automne 2026|Jeu (Cezar Capacle)|300 %
+#Périls & Princesses
+D||Livre de base
+F|nov. 2026|Sweet Revenge|Date d'impression
+#Princesse Gardienne
+D||Jeu
+@Les Livres de l'Ours
+#Fléaux!
+D||Édition augmentée|PDF/POD
+#Striscia
+D||La Cité rouge|PDF/POD
+A|non daté|Mémoires d'un spadassin II, Par-delà les Mers, Sur la piste du pendu, Éminences grises
+@Ludospherik
+#Barbarians of Lemuria
+D||Chroniques Lémuriennes 4 – La Perle du Beshaar
+#Würm
+L|fin oct. 2026|Boîte de découverte + Expériences|Repris de BBE
+@Matagot
+#Paranoïa
+D||Perfect Edition (gamme)|Co-production Akiléos
+#Root
+D||Base, Pérégrins & Horsains, accessoires
+@Mnémos / Modül
+#Dark Earth
+F|T2 2027|L'ère de la marche (livres, campagne, coffret)|~300 % (Livrium)
+#Jadis
+A|non daté|Jeu
+#Le Legs de Saint-Aymond
+D||Jeu|Avec Ludika / XII Singes
+#Nephilim
+A|2026 ?|Le Syllabaire d'Alcyone
+A|2027|Nephilim Arcanum
+A|non daté|Nephilim Éveil (boîte d'initiation)
+#Thoan
+D||Gamme + Initiative !|Avec XII Singes
+#Traveller
+R|avant Noël 2026|Saison 1 (base, compagnon, suppléments, La Chute de Tinath…)|Retraduction et réimpression complète
+A|2027|Saison 2
+#Trégor
+D||Gamme
+@Monolith
+#Cadwallon
+A|2027|Livre d'Aarklash
+#Conan
+C||Upon the Blood Red Tide, Shadows of Zamora|Bilingue
+#Mécamorphosis
+V|2026|Base, guide de Paris, écran|Bilingue
+#Mythic Battles
+F|automne 2026|Pantheon + Ragnarök
+@Mr. Frankenstein
+#Black Trinity
+D||Jeu|PDF/POD
+#Contes de Minuit
+D||Livre|PDF/POD
+#Paradis Perdu
+D||Jeu|PDF/POD
+@Néoludis
+#Everspark, Midnight Owl, Wire in the Woods
+A|2027|Jeux
+#Everyday Heroes
+P|nov. 2026|Base, Skull Island : Kong, Pacific Rim, écran
+#Fondations de l'Imaginaire
+D||Hellgreen, Haiku, Le journal d'un Bonsai, Un café à Paris
+#Infaernum
+A|oct. 2026|Jeu
+@Obhéa
+#Grecka
+V|2026|Jeu|Livret de découverte dispo
+#Imperium5
+R|début 2027|2 livres de base, coffret, écran, 3 campagnes|~300 % ; repoussé
+#La Guilde des Ombres
+A|2026–2027|Jeu
+#Les Veilleuses
+D||Jeu
+#Lunes
+X||Jeu|Financement raté, ajourné
+#SuperBâton RPG
+V|prochainement|Édition pro bilingue
+#Vers le dernier outrage
+V|2026|Jeu complet|Kit papier dispo
+#Wallow Wide
+A|non daté|Suite du kit solo
+@Odonata
+#Insectopia
+F|janv. 2027|Écran + livret, Cultures et aventures|Édition 10 ans
+A|2028|2e édition
+#La Brigade du Steam
+V|2027|Jeu
+#Les Chroniques de Vaelran
+X||Jeu|Financement raté
+#Les Enfants d'Enorya
+?||Jeu|En développement
+#Les Gardiens de l'Éther
+D||Boîte + livre de base, accessoires|160 %
+A|non daté|Livre univers
+#Notre Ombre
+V|début nov. 2026|Jeu
+#Omega
+D||Gamme + 2 recueils de scénarios
+#Résilience
+A|2026–2027|Jeu
+#Sapa Inca
+D||Gamme
+F|nov. 2026|Paititi + L'Ordre des Amachaq + aides|~500 % ; Prévu mars 2026
+#Terres d'Uchronies
+A|lointain|Empire byzantin, Inquisition espagnole
+#The UltraViolet Grasslands
+D||Livre, écran, plans
+@Open Sesame Games
+#Ecryme
+L||Les secrets de l'Ecryme (+ cahiers, dossiers, boîte collector)|>750 %
+#Les Chants de Loss
+D||Chroniques Lossyannes
+#Metal Adventures
+D||v1.5 + Mutant Apocalypse
+#Singularités
+D||Kit de découverte (PDF)
+#Te Deum pour un Massacre
+?||Suivi
+@Pattern Recog Editions
+#CBR+PNK
+A|fin 2026|Augmented (VF)
+#Defiant
+A|2026–2027|Jeu|Financement interrompu ; kit PDF
+#Hieronymus
+D||Livret, fiches, plan|~300 %
+#Majestic 12
+D||Base + recueil
+#Orbital Blues
+D||Base + écran
+@Posidonia Editions
+#2103, la fin d'un monde
+F|S1 2027|Jeu|150 %, relancé après échec
+#Chosen Ones
+V|2026 ?|L'expansion du rêve
+#Les Chroniques du Lac d'Or
+V|non daté|Jeu|Kit papier dispo
+#Sous le règne de Cthulhu
+R|S2 2026 – S1 2027|Livre + 260 cartes|Prévu déc. 2024
+#Ynn Pryddein
+R|hiver 2026|Base, carte, écran
+@Rafiot Fringant
+#Arkeos
+D||Adventures (3 livres, écran, cartes, boîte)|300 %
+A|non daté|Horizons lointains (5 scénarios)
+A|non daté|Premier supplément|En maquette
+#Solstices
+X||Jeu|Ne se fera plus chez Rafiot Fringant (annoncé le 28/11)
+#Trail of Cthulhu
+D||Eternal Lies
+P|Noël 2026|Livre du Meneur, Livre du Joueur, écran|Préco prévue nov. 2026
+#Tribute
+D||Diableries
+@Raise Dead
+#Bitume
+A|début 2027|Campagne road-movie
+#In Nomine Satanis / Magna Veritas
+D||Édition révisée
+D||Écran, Cantique de l'ère quantique
+A|non daté|Boîte de découverte|En écriture
+@Le Scriptarium
+#Défis Fantastiques
+D||Port du Sable Noir (+ 2 scénarios, carte)
+R|non daté|Premiers Défis
+A|hiver 2026|La Forêt des Malédictions
+#Rêve de Dragon
+D||Miroirs des Terres Médianes (coffret)
+A|non daté|Campagne inédite
+A|lointain|Réédition des Voyages
+@Sethmes
+#Aventures dans le Monde Intérieur
+D||Stocks Ludopathes
+A|non daté|Nouveau supplément
+#Kémi
+D||Amat (scénario PDF)
+A|non daté|Noun (campagne)
+#NOC
+D||Diffractions obsidionales + L'Extérieur
+V|fin 2026|Lueurs obsidionales tome 2
+@Storyline
+#Arkhanval
+D||2 livres de base, écran, carte, accessoires
+V|non daté|Les Larmes d'Istara (campagne)
+#Brindlewood Bay
+D||Base, Nephews in Peril!, Voyages en France|660 %
+#L'horloge du diable
+A|2026|Jeu
+@Studio09
+#Los Angeles 2045
+D||Black Files #5
+@Studio Absinthe
+#Coeurs du Wulin
+D||VF|PDF/POD
+#Dominion
+D||Livre de base|150 % ; PDF/POD
+D||Chroniques de la grandeur éphémère
+#Pasion de las pasiones
+D||Livre|PDF/POD
+A|non daté|Tormentas del Corazón
+#Sig : la Cité des Lames
+D||Livre
+@Studio Deadcrows
+#AKOBA
+A|2027|Jeu|En écriture
+#Après 12 années
+A|fin 2026|VF (jeu solo)|Directement en boutiques
+#Collection Ébauche
+A|2027|Seconds Couteaux, Les passagers du vide, Complot(s)
+#Collection Esquisse
+A|fin 2026|Wolfmoon, Trickytophe, Cellumine, Masques
+#Cthulhu Confidential
+R|automne 2026|La collection du comte Vraskoy, La brume rouge, Even Death Can Die|Chez l'imprimeur
+#Cthulhu No Kami
+D||Livre de base|~4 ans de retard
+A|fin 2026|Recueil de Kaidan 2
+?||Coffret découverte, campagne
+#Dead Lines
+D||Magazine n° 0|PDF gratuit
+#Donjons & Chatons
+D||Marais
+A|automne 2026|Château Haut
+A|2027|Grande Pyramide
+#Inachevés
+D||Base, écran + livret, cartes|>500 %
+#Kobolds Ate My Baby!
+D||VF
+#Metropolis
+V|2027|Jeu
+#Mindjammer
+R|non daté|2 suppléments|En relecture
+#Monster of the Week
+A|non daté|Codex of Worlds, Tome of Mysteries, Apocrypha, Hunter's Journal, Slayer Book
+#Opus Anima
+D||Base, écran, campagne
+#Pendragon
+F|fin 2026|Base, livre du MJ, écran, The Grey Knight, campagne FR, scénarios|~850 %
+V|2027|The Great Hunt, The Savage King, Noble's Book (+ Bestiaire ?)
+#RuneQuest
+D||Réédition Glorantha
+C|printemps–été 2027|Cultes IV, Guide de la Passe du Dragon, Sartar
+#The Yellow King
+A|fin 2027|Jeu-campagne|Avec Pattern Recog
+#Triangle Agency
+F|printemps 2027|Base, The Vault, écran, dés|450 %
+#Uprising
+V|2027|VF
+#Venzia
+A|non daté|Supplément pèlerins|Clôt la campagne
+@Sycko
+#Crimes
+R|non daté|Aube de Sang (réédition)|Prévu sept. 2023
+R|non daté|Scènes de Crimes
+D||L'Heur du Crimes #1
+L||Decks d'états et de déchéance|Livraison partielle
+#D&D and philosophy
+D||VF|125 %
+#Within
+D||Kit du MJ
+R|non daté|Kath, Urban Legend, Fondation Mercurius, Bain de sang|Prévu automne 2023
+@Terres Étranges
+#Sombre
+D||Hors-Série #17
+@Les XII Singes
+#Abstract Donjon 2
+L|fin 2026|Base, écran, Initiative!, Trois-Lisières, Sun Gaze, Tortugara, Zone 51|>300 % ; boutiques fin fév. 2027
+#Anthéas
+A|2027|Nouvelle édition
+#Arcane XV
+D||Campagne + système, tarot, écran
+#Babel
+F|S1 2027|Fables 2, Fables 3|>400 %
+#Chiens de guerre
+F|fin 2026|Base, Chroniques du Meneur, écran, module solo, cartes|800 % ; chez l'imprimeur
+#Cthulhu Hack
+D||Libri Deorum|>700 %
+L|nov. 2026|N'est pas mort ce qui à jamais dort (campagne)|1700 %
+A|avril 2027|Libri Oniricum
+#Cthulhu Tenebris
+C||Les Cédules + Les sceaux de R'lyeh
+#D3troit
+D||Base, écran, accessoires|~300 %
+#Dangerous Gary
+D||Base, écran, guide PJ, Boîte rouge, Boîte bleue|>500 %
+#Dark Monkeys
+A|été 2027|Le pacte des ronces
+A|sept. 2027|Quand vient la moisson
+#Ein Sof
+D||Jeu|~600 %
+#Fléaux des Ténèbres
+F|fin 2026|Base, écran, Initiative!, Améliorations, Les Quatre Provinces|>300 % ; boutiques fév. 2027
+#Into the Odd 2
+D||VF, Londres, Paris Dessous, écran|500 %
+#Khaos 1795
+?||2e édition
+#L'Ange du Chaos
+D||Base, MJ, campagne, écran, decks|>650 %
+#Le Cabinet des murmures
+D||Réédition, Grimoire, Dévoreurs, 2 recueils|>450 %
+#Les Chroniques de Forge-Pierre
+D||4 volumes, pack MJ, livrets|~300 %
+#Les Oubliés
+F|S1 2027|La Nuit des Reines, Voyages & destinée, Parjures & féérie, tarot Augures|>500 %
+#Lieux d'Aventure
+A|fin 2026|2e édition
+#MAGNA
+D||Gamme + Initiative!
+#Medium Aevum
+D||Terrae Sanctae
+#Miles Christi
+A|non daté|Réédition
+#Missions
+D||4 livrets
+#Mythic Bastionland
+V|avril 2027|VF
+#Nibiru
+D||Réédition du livre de base, cartes, guide SF|~250 % ; boutiques oct. 2026
+A|non daté|Xanadu (supplément)
+#Retour à la Tour Sombre
+D||Gamme
+#Rex Elfica
+?|2027|Préquelle de Pax Elfica
+#Terra Incognita
+V|rentrée 2027|2e édition
+#Thanatos
+D||Gamme
+#Unification
+V|janv.–fév. 2027|Jeu
+#Wastburg
+V|fin oct. 2026|Gueule d'aurore
+@Yggdrasil
+#Darkrunes
+D||Empire Minoen (édition limitée)
+#Ji-Herp
+X||v3|Financement arrêté à 13 % ; PDF gratuit prévu
+#Walkyrie Unit
+A|non daté|Jeu|En développement
+@7ème Cercle
+#Z-Corps
+R|non daté|Final Cut (3 volumes dont Dead in New York)|Prévu oct. 2022, toujours annoncé « chez l'imprimeur »
+@Divers
+#Âge des Wyvernes
+A|non daté|Portes, Monstres & Trésors|Éditeur associatif
+#Anime was a mistake
+F|non daté|Jeu|>400 %
+#Antika
+F|fin 2026|Kosmos Magika|500 %
+#Argyropée
+D||Cartographes (Rats des villes, Loin de toute lumière)|~500 %, livré
+#Avalon
+D||Kit de découverte|Arnaud Cuidet ; Patreon, cherche un éditeur
+#Backslash
+D||Jeu|Willy Favre ; PDF/POD, suivi prévu
+#Breach, Kentaurus
+A|non daté|Jeux|Konrad Lejuste ; en développement
+#Bubblegumshoe
+D||Bienvenue à Drewsbury|Aux portes de l'imaginaire
+V|non daté|Casting the Runes|Kit découverte dispo
+#Chivalry & Sorcery 5e
+A|fin 2026|Livre de base|Scriptorium ; basic rules dispo
+#Chorogaiden
+V|Halloween 2026|Jeu|Coyote Tales
+#Donjon Bonus
+D||Tome 3, Dynasties et Magiciens
+#Fantasie Classique
+A|2027|Unearthed Companion (VF)|d100.fr
+#Fever Town
+F|début 2027|Jeu + kit découverte|Autoproduit ; ~500 %
+#Fondu au Noir
+D||La Maison de l'architecte|~100 %
+A|2026|Aventure solo (l'Agence)
+#France Occulte
+D||Jeu|Auteur amateur ; PDF
+#Gutterpunk
+D||Jeu|Skaldirion ; 103 %
+#High School Cthulhu
+F|non daté|Jeu|Boom Boom Games ; ~200 %
+#Horreur Liminale
+V|non daté|Jeu|PDF gratuit dispo
+#In vino veritas
+R|non daté|Jeu|Dirty Clean Crew ; financé
+#Kobold Érudit
+R|non daté|Foraging, Harvesting & Natural Discovery (VF)|~200 %
+A|mars 2027|L'Ultime Bestiaire : peuples fées
+#L'avènement
+V|non daté|JdR bilingue|Tiré de romans autoproduits
+#L'Histoire du jeu de rôle en BD
+D||Livre|Les Humanoïdes Associés
+#Les Chants de Tindalos
+F|non daté|Les Noces de Belzébuth|>500 %
+#Les Contes du Gris
+X||Prévalence|Financement à ~50 % ; reboot possible
+#Les Héritiers
+D||Les Dieux Perdus vol. 1 (PDF)|Metaplot ; papier envisagé 2027
+#Maât 2e édition
+C|déc. 2026|Maât 2e édition|100 %
+#Merc, PSI World, Gangster, Bunnies & Burrows
+D||Merc, PSI World, Gangster, Bunnies & Burrows|Antiques RPG
+#Mundus Vetus
+D||Mundus Vetus|Auto-édition ; PDF/POD
+#Mythras
+D||Un Oiseau dans la main ; M-Space : Reflux, Elevation ; Fantasie Classique : Le Phare solitaire, Fondamentaux|d100.fr
+#Normazone
+F|non daté|Normazone|Bruno Guérin ; Illustrations IA
+#Persika
+A|2027|Persika|Bruno Guérin ; Spin-off d'Antika
+#Petites Sorcières
+F|nov. 2026|réédition + Nouvelles Aventures|Aurora Games ; 230 %
+#Poudre & Lame
+R|non daté|Poudre & Lame|PDF dispo
+#Reflets de l'aube et du crépuscule
+D||Reflets de l'aube et du crépuscule|Cybermage
+#Rétrocity, Kingdom of Ife
+A|2027|Rétrocity, Kingdom of Ife|Makhulu Studio
+#RPG Bossmaker
+C||RPG Bossmaker|Le Scénarurgien
+#Sea of Thieves
+F|fin 2026|Sea of Thieves|Réussite critique ; 800 % ; Pas de boutiques
+#Seeds of Wars
+R|non daté|Un nouvel horizon
+#Shaan
+D||Shaan World – Chrysalys|Shaan
+A|fin 2026|Shaan Family – Graines d'aventures|Shaan ; Direct boutiques
+A|non daté|Par-delà les rivages (Shaan Renaissance)|Shaan
+#Slugblaster
+V|nov. 2026|Slugblaster|Skaldirion
+#Soleil Noir
+A|bientôt|Raspoutitsa|Konrad Lejuste
+#Stella Taurus
+V|prochainement|Stella Taurus|Naplam Editions
+#Terraforming Mars
+R|non daté|Terraforming Mars|Éditeur espagnol ; CF 3000 %, prévu juin 2026
+#Terre Rouge (RuneQuest)
+D||Terre Rouge (RuneQuest)|Amateur (Jonstown Compendium) ; PDF
+#Tetra
+D||Les Roublards|Konrad Lejuste ; PDF/POD
+#Those Little Towns
+D||Those Little Towns|Gulix
+#Tōkyō Disruptions
+D||Tōkyō Disruptions|Auto-édition (Garagarape) ; POD
+#Trenchcoat Raccoons
+F|début 2027|Trenchcoat Raccoons
+#Trilogie punk
+D||Trilogie punk|Côme Martin
+#Tunnels & Trolls
+D||Vingt Mille Lieues sous les terres|Grimtooth ; POD
+A|non daté|Tunnels & Trolls Plus|Grimtooth
+#Une semaine avec Grenouille et Lapin
+L||Une semaine avec Grenouille et Lapin|Côme Martin
+#Villain's Quest
+D||Villain's Quest|Aurora Games
+#Zombiology
+D||Zombiology|Damien C.
+A|non daté|4 coffrets de suivi|Damien C.
+ 

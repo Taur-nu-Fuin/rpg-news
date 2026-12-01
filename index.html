@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Sorties JdR francophones</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="row">
+    <div>
+      <h1>Sorties JdR francophones</h1>
+      <p class="meta" id="meta">Chargement des données…</p>
+    </div>
+    <input id="q" type="search" placeholder="Chercher une gamme, un ouvrage, une note…" aria-label="Recherche">
+  </div>
+  <div class="strip" id="strip" aria-label="À venir par période (cliquer pour filtrer)"></div>
+</header>
+<div class="wrap">
+  <nav id="nav" aria-label="Éditeurs"></nav>
+  <main>
+    <select id="edsel" aria-label="Éditeur"></select>
+    <div class="head">
+      <div><h2 id="title">…</h2><p class="sum" id="sum"></p></div>
+      <div class="nav2"><button id="prev" title="Éditeur précédent (←)">← <span></span></button><button id="next" title="Éditeur suivant (→)"><span></span> →</button></div>
+    </div>
+    <div class="tool" id="tool"></div>
+    <p class="active" id="active"></p>
+    <div id="list"></div>
+    <footer>
+      <span id="foot"></span>
+      <label class="load" for="file">Charger un autre fichier de données…</label>
+      <input type="file" id="file" accept=".txt,text/plain">
+    </footer>
+  </main>
+</div>
+</body>
+</html>
