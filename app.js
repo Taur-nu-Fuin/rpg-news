@@ -16,7 +16,7 @@ const frDate=d=>/^\d{4}-\d\d-\d\d$/.test(d||'')?d.split('-').reverse().join('-')
 let D={items:[],eds:[],src:{},maj:''};
 const S={ed:'tous',ph:'avenir',st:new Set(),per:'',q:'',src:new Set(),sort:'gamme'};
 try{const m=JSON.parse(localStorage.getItem('sjdr')||'{}');if(m.ph)S.ph=m.ph;if(m.sort)S.sort=m.sort}catch(e){}
- 
+
 /* période : clé triable, libellé, dépassé ? */
 function per(e){
   const t=fold(e||'').trim();
@@ -66,7 +66,7 @@ function pass(i,skip){
   return true;
 }
 function save(){try{localStorage.setItem('sjdr',JSON.stringify({ph:S.ph,sort:S.sort}))}catch(e){}}
- 
+
 function renderStrip(){
   const m=new Map();
   for(const i of D.items)if(edOk(i)&&i.ph==='avenir'&&pass(i,'per')){const b=m.get(i.b[0])||{l:i.b[1],k:i.b[2],n:0};b.n++;m.set(i.b[0],b)}
@@ -139,12 +139,11 @@ function go(ed,push=true){
 function fromHash(){const h=location.hash.replace(/^#ed-/,'');const e=D.eds.find(x=>slug(x)===h);go(e||'tous',false)}
 function load(txt,origin){
   D=parse(txt);
-  const s=Object.entries(D.src).map(([k,v])=>`<a href="${esc(v.u)}" rel="noopener noreferrer">${esc(v.n)}</a> (${esc(v.i)})`).join(' · ');
   $('meta').textContent=`${D.items.length} entrées, ${D.eds.length} éditeurs · données du ${frDate(D.maj)}`;
-  $('foot').innerHTML='Sources : '+s+'. Fichier : '+esc(origin)+'. Format : @Éditeur, #Gamme, puis statut|échéance|ouvrage|note|source.';
+  $('foot').textContent='Fichier : '+origin+'. Format : @Éditeur, #Gamme, puis statut|échéance|ouvrage|note|source.';
   fromHash();
 }
- 
+
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
   if(b.dataset.ed!==undefined)go(b.dataset.ed);
@@ -171,8 +170,7 @@ window.addEventListener('popstate',fromHash);
 document.addEventListener('dragover',e=>{e.preventDefault();document.body.classList.add('drop')});
 document.addEventListener('dragleave',e=>{if(!e.relatedTarget)document.body.classList.remove('drop')});
 document.addEventListener('drop',e=>{e.preventDefault();document.body.classList.remove('drop');const f=e.dataTransfer.files[0];if(f)f.text().then(t=>load(t,f.name))});
- 
+
 fetch('sorties.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>load(t,'sorties.txt'))
  .catch(()=>{$('meta').textContent='Fichier sorties.txt introuvable à côté de la page : chargez-le avec le bouton en bas ou glissez-le ici.';$('title').textContent='Aucune donnée';});
 }
- 

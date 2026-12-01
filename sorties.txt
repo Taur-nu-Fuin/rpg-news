@@ -4,7 +4,7 @@
 !src g|Le GROG|https://www.legrog.org/planning|non lue : lecture automatique refusée (robots.txt), en attente d'une copie
 !maj 2026-12-01
 !st D=Dispo L=Livraison en cours P=Précommande C=Financement en cours F=Financé V=Financement prévu R=Retard A=Annoncé ?=Rumeur X=Annulé / arrêté T=Transféré
- 
+
 @2d sans faces
 #Erdorin:2300
 A|non daté|Jeu (suite de Tigres Volants)|Avec Love Engine
@@ -1072,4 +1072,3 @@ D||Villain's Quest|Aurora Games
 #Zombiology
 D||Zombiology|Damien C.
 A|non daté|4 coffrets de suivi|Damien C.
- 

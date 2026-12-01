@@ -81,4 +81,3 @@ footer label{cursor:pointer}
 @media(max-width:860px){.wrap{grid-template-columns:minmax(0,1fr)}nav{display:none}#edsel{display:block;width:100%;min-height:44px;margin:0 0 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 10px}}
 @media(max-width:600px){.gam{grid-template-columns:minmax(0,1fr)}li{grid-template-columns:auto minmax(0,1fr)}li .pr{grid-column:1/-1}.nav2 button{padding:8px 10px}.head{align-items:flex-start}}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:height .25s ease}}
- 
