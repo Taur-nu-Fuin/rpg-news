@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#17191d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ebe3d2" media="(prefers-color-scheme: light)">
 <title>Sorties JdR francophones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
@@ -12,10 +17,13 @@
 <header class="top">
   <div class="row">
     <div>
-      <h1>Sorties JdR francophones</h1>
+      <h1><span class="logo" aria-hidden="true">🎲</span>Sorties JdR francophones</h1>
       <p class="meta" id="meta">Chargement des données…</p>
     </div>
-    <input id="q" type="search" placeholder="Chercher une gamme, un ouvrage, une note…" aria-label="Recherche">
+    <div class="find">
+      <input id="q" type="search" placeholder="Chercher une gamme, un ouvrage, une note…" aria-label="Recherche">
+      <button id="theme" class="ico" type="button" aria-label="Changer de thème">🌓</button>
+    </div>
   </div>
   <div class="strip" id="strip" aria-label="À venir par période (cliquer pour filtrer)"></div>
 </header>
@@ -32,7 +40,7 @@
     <div id="list"></div>
     <footer>
       <span id="foot"></span>
-      <label class="load" for="file">Charger un autre fichier de données…</label>
+      <label class="load" for="file">📂 Charger un autre fichier de données…</label>
       <input type="file" id="file" accept=".txt,text/plain">
     </footer>
   </main>

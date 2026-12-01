@@ -1,9 +1,11 @@
 /* Sorties JdR francophones — script de la page.
-   Version compatible CSP stricte (script-src 'self', style-src 'self') :
+   Compatible CSP stricte (script-src 'self', style-src 'self') :
    aucun script ni attribut style en ligne ; les hauteurs de la frise sont posées par CSSOM. */
 {
-const ST={D:['Dispo','sD','sorti'],L:['Livraison en cours','sL','avenir'],P:['Précommande','sP','avenir'],C:['Financement en cours','sC','avenir'],F:['Financé','sF','avenir'],V:['Financement prévu','sV','avenir'],R:['Retard','sR','avenir'],A:['Annoncé','sA','avenir'],'?':['Rumeur','sQ','avenir'],X:['Annulé / arrêté','sX','abandon'],T:['Transféré','sT','abandon']};
-const PH=[['tout','Tout'],['avenir','À venir'],['sorti','Sortis'],['abandon','Abandonnés']];
+/* statut : libellé, couleur, phase, icône, libellé court (filtres) */
+const ST={D:['Dispo','sD','sorti','✅','Dispo'],L:['Livraison en cours','sL','avenir','🚚','Livraison'],P:['Précommande','sP','avenir','🛒','Précommande'],C:['Financement en cours','sC','avenir','💰','En financement'],F:['Financé','sF','avenir','🎉','Financé'],V:['Financement prévu','sV','avenir','🗓️','À financer'],R:['Retard','sR','avenir','⏳','Retard'],A:['Annoncé','sA','avenir','📣','Annoncé'],'?':['Rumeur','sQ','avenir','🔮','Rumeur'],X:['Annulé / arrêté','sX','abandon','❌','Annulé'],T:['Transféré','sT','abandon','🔀','Transféré']};
+const PH=[['tout','Tout','📚'],['avenir','À venir','✨'],['sorti','Sortis','📖'],['abandon','Abandonnés','🪦']];
+const BI={late:'⚠️',loin:'🔭',nd:'❓'};
 const MO={janv:1,'fév':2,fev:2,mars:3,avril:4,avr:4,mai:5,juin:6,juil:7,'août':8,aout:8,sept:9,oct:10,nov:11,'déc':12,dec:12};
 const SE={printemps:2,'été':3,ete:3,automne:4,'rentrée':3,halloween:4,'noël':4,noel:4,hiver:4,'début':1,fin:4,t1:1,t2:2,t3:3,t4:4};
 const MN=['janv.','févr.','mars','avril','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
@@ -12,10 +14,21 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fold=s=>String(s).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const slug=s=>fold(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'x';
 const $=id=>document.getElementById(id);
+const ic=s=>`<span class="ic" aria-hidden="true">${s}</span>`;
 const frDate=d=>/^\d{4}-\d\d-\d\d$/.test(d||'')?d.split('-').reverse().join('-'):(d||'?');
 let D={items:[],eds:[],src:{},maj:''};
-const S={ed:'tous',ph:'avenir',st:new Set(),per:'',q:'',src:new Set(),sort:'gamme'};
-try{const m=JSON.parse(localStorage.getItem('sjdr')||'{}');if(m.ph)S.ph=m.ph;if(m.sort)S.sort=m.sort}catch(e){}
+const S={ed:'tous',ph:'avenir',st:new Set(),per:'',q:'',src:new Set(),sort:'gamme',theme:''};
+try{const m=JSON.parse(localStorage.getItem('sjdr')||'{}');if(m.ph)S.ph=m.ph;if(m.sort)S.sort=m.sort;if(m.theme)S.theme=m.theme}catch(e){}
+
+/* thème : clair, sombre, ou celui du système si rien n'est choisi */
+const root=document.documentElement,mqLight=matchMedia('(prefers-color-scheme: light)');
+function applyTheme(){
+  if(S.theme)root.dataset.theme=S.theme;else delete root.dataset.theme;
+  const dark=S.theme?S.theme==='dark':!mqLight.matches,b=$('theme');
+  if(b){b.textContent=dark?'☀️':'🌙';b.title=dark?'Passer en thème clair':'Passer en thème sombre';b.setAttribute('aria-label',b.title)}
+}
+mqLight.addEventListener('change',applyTheme);
+applyTheme();
 
 /* période : clé triable, libellé, dépassé ? */
 function per(e){
@@ -65,7 +78,7 @@ function pass(i,skip){
   if(S.q&&!S.q.split(/\s+/).every(w=>i.txt.includes(w)))return false;
   return true;
 }
-function save(){try{localStorage.setItem('sjdr',JSON.stringify({ph:S.ph,sort:S.sort}))}catch(e){}}
+function save(){try{localStorage.setItem('sjdr',JSON.stringify({ph:S.ph,sort:S.sort,theme:S.theme}))}catch(e){}}
 
 function renderStrip(){
   const m=new Map();
@@ -73,7 +86,7 @@ function renderStrip(){
   const bs=[...m.entries()].sort((a,b)=>a[1].k-b[1].k),mx=Math.max(1,...bs.map(b=>b[1].n));
   if(S.per&&!m.has(S.per))bs.push([S.per,{l:'Période choisie',n:0}]);
   const el=$('strip');
-  el.innerHTML=bs.length?bs.map(([id,b])=>`<button class="bar${id==='late'?' late':''}" data-p="${esc(id)}" data-h="${Math.round(6+64*b.n/mx)}" aria-pressed="${S.per===id}"><b>${b.n}</b><i></i><span>${esc(b.l)}</span></button>`).join(''):'<p class="meta pad">Aucune sortie à venir pour cette sélection.</p>';
+  el.innerHTML=bs.length?bs.map(([id,b])=>`<button class="bar${id==='late'?' late':''}" data-p="${esc(id)}" data-h="${Math.round(6+64*b.n/mx)}" aria-pressed="${S.per===id}"><b>${b.n}</b><i></i><span>${BI[id]?ic(BI[id])+' ':''}${esc(b.l)}</span></button>`).join(''):'<p class="meta pad">Aucune sortie à venir pour cette sélection.</p>';
   /* hauteur des barres via CSSOM (autorisé par la CSP, contrairement à l'attribut style) */
   el.querySelectorAll('.bar').forEach(b=>{b.querySelector('i').style.height=b.dataset.h+'px'});
 }
@@ -81,7 +94,7 @@ function renderNav(){
   const c={};let tot=0;
   for(const i of D.items)if(pass(i)){c[i.ed]=(c[i.ed]||0)+1;tot++}
   const opt=[['tous','Tous les éditeurs',tot],...D.eds.map(e=>[e,e,c[e]||0])];
-  $('nav').innerHTML=opt.map(([k,l,n])=>`<button data-ed="${esc(k)}" aria-current="${S.ed===k}" class="${n?'':'none'}"${n?'':' title="Aucune entrée avec les filtres actuels"'}><span>${esc(l)}</span><small>${n}</small></button>`).join('');
+  $('nav').innerHTML=opt.map(([k,l,n])=>`<button data-ed="${esc(k)}" aria-current="${S.ed===k}" class="${n?'':'none'}"${n?'':' title="Aucune entrée avec les filtres actuels"'}><span>${k==='tous'?ic('📚')+' ':''}${esc(l)}</span><small>${n}</small></button>`).join('');
   $('edsel').innerHTML=opt.map(([k,l,n])=>`<option value="${esc(k)}"${S.ed===k?' selected':''}>${esc(l)} (${n})</option>`).join('');
   const cur=$('nav').querySelector('[aria-current=true]');if(cur&&renderNav.scroll){cur.scrollIntoView({block:'nearest'});renderNav.scroll=false}
 }
@@ -89,32 +102,33 @@ function renderTool(){
   const base=D.items.filter(i=>edOk(i)&&pass(i,'st'));
   const cnt={};base.forEach(i=>cnt[i.s]=(cnt[i.s]||0)+1);
   const srcs=Object.keys(D.src).filter(k=>D.items.some(i=>i.src===k));
-  $('tool').innerHTML='<span class="lab">Afficher</span>'+PH.map(([k,l])=>`<button data-ph="${k}" aria-pressed="${S.ph===k}">${l}</button>`).join('')
-   +'<span class="sep"></span><span class="lab">Statut</span>'+Object.entries(ST).filter(([k])=>cnt[k]||S.st.has(k)).map(([k,[l,c]])=>`<button class="chip k-${c}" data-st="${esc(k)}" aria-pressed="${S.st.has(k)}"><span class="dot"></span>${l} <small>${cnt[k]||0}</small></button>`).join('')
-   +'<span class="sep"></span><label class="lab" for="sort">Tri</label><select id="sort" class="tsel"><option value="gamme"'+(S.sort==='gamme'?' selected':'')+'>Par gamme</option><option value="date"'+(S.sort==='date'?' selected':'')+'>Par échéance</option></select>'
-   +(srcs.length>1?'<span class="sep"></span><span class="lab">Source</span>'+srcs.map(k=>`<button data-src="${esc(k)}" aria-pressed="${S.src.has(k)}">${esc(D.src[k].n)}</button>`).join(''):'');
+  const seg=PH.map(([k,l,s])=>`<button data-ph="${k}" aria-pressed="${S.ph===k}">${ic(s)}${l}</button>`).join('');
+  const chips=Object.entries(ST).filter(([k])=>cnt[k]||S.st.has(k)).map(([k,[l,c,,s,sh]])=>`<button class="chip k-${c}" data-st="${esc(k)}" aria-pressed="${S.st.has(k)}" title="${esc(l)}">${ic(s)}${esc(sh)}<small>${cnt[k]||0}</small></button>`).join('');
+  $('tool').innerHTML=`<div class="frow"><span class="lab">Afficher</span><div class="seg" role="group" aria-label="Afficher">${seg}</div><span class="grow"></span><label class="lab short" for="sort">Trier</label><select id="sort" class="tsel"><option value="gamme"${S.sort==='gamme'?' selected':''}>📜 Par gamme</option><option value="date"${S.sort==='date'?' selected':''}>📅 Par échéance</option></select></div>`
+   +`<div class="frow"><span class="lab">Statut</span><div class="chips" role="group" aria-label="Statut">${chips||'<span class="none">Aucun</span>'}</div></div>`
+   +(srcs.length>1?`<div class="frow"><span class="lab">Source</span><div class="chips">${srcs.map(k=>`<button class="chip" data-src="${esc(k)}" aria-pressed="${S.src.has(k)}">${esc(D.src[k].n)}</button>`).join('')}</div></div>`:'');
   const a=[];
   if(S.ph!=='tout')a.push(PH.find(p=>p[0]===S.ph)[1].toLowerCase()+' uniquement');
   if(S.per){const it=D.items.find(i=>i.b[0]===S.per);a.push('période '+(it?it.b[1]:S.per))}
   if(S.q)a.push('recherche « '+S.q+' »');
   if(S.st.size)a.push([...S.st].map(k=>ST[k][0]).join(', '));
-  $('active').innerHTML=a.length?'Filtré : '+esc(a.join(' · '))+'<button id="clear">tout effacer</button>':'';
+  $('active').innerHTML=a.length?ic('🔎')+' Filtré : '+esc(a.join(' · '))+'<button id="clear">✖ tout effacer</button>':'';
 }
 function row(i){
-  const[l,c]=ST[i.s],late=i.ph==='avenir'&&i.p.o;
+  const[l,c,,s]=ST[i.s],late=i.ph==='avenir'&&i.p.o;
   const src=Object.keys(D.src).length>1&&D.items.some(x=>x.src!=='f')?`<span class="src" title="${esc(D.src[i.src]?.n||i.src)}">${esc(i.src)}</span>`:'';
-  return `<li><span class="st k-${c}"><span class="dot"></span>${l}</span><span class="ech${late?' late':''}"${late?' title="Échéance dépassée"':''}>${esc(i.e||(i.s==='D'?'':'—'))}</span><span class="pr${i.ph==='abandon'?' x':''}">${esc(i.pr)}${src}${i.n?`<span class="note">${esc(i.n)}</span>`:''}</span></li>`;
+  return `<li><span class="st k-${c}">${ic(s)}${l}</span><span class="ech${late?' late':''}"${late?' title="Échéance dépassée"':''}>${late?ic('⚠️')+' ':''}${esc(i.e||(i.s==='D'?'':'—'))}</span><span class="pr${i.ph==='abandon'?' x':''}">${esc(i.pr)}${src}${i.n?`<span class="note">${esc(i.n)}</span>`:''}</span></li>`;
 }
 const ord={avenir:0,sorti:1,abandon:2};
 const cmp=(a,b)=>ord[a.ph]-ord[b.ph]||(a.ph==='avenir'?a.p.k-b.p.k:0)||fold(a.pr).localeCompare(fold(b.pr));
 function gammes(list,showEd){
   const by=new Map();list.forEach(i=>{const k=i.ed+'\u0000'+i.g;(by.get(k)||by.set(k,[]).get(k)).push(i)});
-  return [...by.values()].sort((a,b)=>fold(a[0].g).localeCompare(fold(b[0].g))).map(v=>`<section class="gam"><h3>${esc(v[0].g)}${showEd?`<small>${esc(v[0].ed)}</small>`:''}</h3><ul>${v.sort(cmp).map(row).join('')}</ul></section>`).join('');
+  return [...by.values()].sort((a,b)=>fold(a[0].g).localeCompare(fold(b[0].g))).map(v=>`<section class="gam"><h3>${ic('📜')}${esc(v[0].g)}${showEd?`<small>${esc(v[0].ed)}</small>`:''}</h3><ul>${v.sort(cmp).map(row).join('')}</ul></section>`).join('');
 }
 function renderList(){
   const list=D.items.filter(i=>edOk(i)&&pass(i));
   const name=S.ed==='tous'?'Tous les éditeurs':S.ed;
-  $('title').textContent=name;
+  $('title').innerHTML=ic(S.ed==='tous'?'📚':'🏰')+esc(name);
   const all=D.items.filter(edOk),ng=new Set(all.map(i=>i.g)).size,av=all.filter(i=>i.ph==='avenir').length,late=all.filter(i=>i.ph==='avenir'&&i.p.o).length;
   $('sum').textContent=`${ng} gamme${ng>1?'s':''} · ${all.length} entrée${all.length>1?'s':''} · ${av} à venir`+(late?` dont ${late} à échéance dépassée`:'')+(list.length!==all.length?` · ${list.length} affichée${list.length>1?'s':''}`:'');
   const keys=['tous',...D.eds],ix=keys.indexOf(S.ed);
@@ -123,9 +137,9 @@ function renderList(){
   $('prev').querySelector('span').textContent=pv?(pv==='tous'?'Tous':pv):'';
   $('next').querySelector('span').textContent=nx||'';
   let h='';
-  if(!list.length)h='<p class="empty">Rien ne correspond à ces filtres pour cet éditeur.</p>';
+  if(!list.length)h='<p class="empty">🕸️ Rien ne correspond à ces filtres pour cet éditeur.</p>';
   else if(S.sort==='date')h=`<ul class="gam flat">${list.slice().sort(cmp).map(i=>row({...i,pr:i.g+' — '+i.pr,n:[S.ed==='tous'?i.ed:'',i.n].filter(Boolean).join(' · ')})).join('')}</ul>`;
-  else if(S.ed==='tous')h=D.eds.map(e=>{const l=list.filter(i=>i.ed===e);return l.length?`<div class="ed"><h2><button data-ed="${esc(e)}">${esc(e)}</button></h2>${gammes(l,false)}</div>`:''}).join('');
+  else if(S.ed==='tous')h=D.eds.map(e=>{const l=list.filter(i=>i.ed===e);return l.length?`<div class="ed"><h2><button data-ed="${esc(e)}">${ic('🏰')}${esc(e)}</button></h2>${gammes(l,false)}</div>`:''}).join('');
   else h=gammes(list,false);
   $('list').innerHTML=h;
 }
@@ -146,7 +160,8 @@ function load(txt,origin){
 
 document.addEventListener('click',ev=>{
   const b=ev.target.closest('button');if(!b)return;
-  if(b.dataset.ed!==undefined)go(b.dataset.ed);
+  if(b.id==='theme'){const dark=S.theme?S.theme==='dark':!mqLight.matches;S.theme=dark?'light':'dark';applyTheme();save()}
+  else if(b.dataset.ed!==undefined)go(b.dataset.ed);
   else if(b.dataset.p!==undefined){S.per=S.per===b.dataset.p?'':b.dataset.p;if(S.per)S.ph='avenir';save();render()}
   else if(b.dataset.ph){S.ph=b.dataset.ph;if(S.ph!=='avenir'&&S.ph!=='tout')S.per='';save();render()}
   else if(b.dataset.st){S.st.has(b.dataset.st)?S.st.delete(b.dataset.st):S.st.add(b.dataset.st);render()}
